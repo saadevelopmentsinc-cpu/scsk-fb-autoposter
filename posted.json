@@ -121,24 +121,25 @@
     "173",
     "170",
     "176",
-    "139"
+    "139",
+    "175"
   ],
-  "last_post_time": "2026-12-11T03:10:06.191682",
-  "last_post_id": "122145925365194814",
+  "last_post_time": "2026-12-11T20:38:12.779658",
+  "last_post_id": "122145992859194814",
   "recent_pillars": [
-    "Calculators",
     "Weather",
     "Photos",
     "Download",
     "Offline",
-    "Weather"
+    "Weather",
+    "Calculators"
   ],
   "recent_cards": [
-    "ad-2.png",
     "ad-5.png",
     "ad-3.png",
     "ad-10.png",
     "ad-6.png",
-    "ad-9.png"
+    "ad-9.png",
+    "ad-5.png"
   ]
 }
