@@ -31,24 +31,25 @@
     "045",
     "040",
     "052",
-    "043"
+    "043",
+    "006"
   ],
-  "last_post_time": "2026-12-24T21:53:42.971034",
-  "last_post_id": "122147168853194814",
+  "last_post_time": "2026-12-25T02:18:25.781971",
+  "last_post_id": "122147180943194814",
   "recent_pillars": [
-    "Calendar",
     "Reports",
     "Calculators",
     "Download",
     "Quick Win",
-    "Photos"
+    "Photos",
+    "Calculators"
   ],
   "recent_cards": [
-    "ad-6.png",
     "ad-4.png",
     "ad-5.png",
     "ad-10.png",
     "ad-2.png",
-    "ad-3.png"
+    "ad-3.png",
+    "ad-6.png"
   ]
 }
