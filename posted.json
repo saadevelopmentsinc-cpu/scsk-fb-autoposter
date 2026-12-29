@@ -47,24 +47,25 @@
     "058",
     "074",
     "077",
-    "049"
+    "049",
+    "066"
   ],
-  "last_post_time": "2026-12-29T00:53:09.194037",
-  "last_post_id": "122147559879194814",
+  "last_post_time": "2026-12-29T07:59:25.645552",
+  "last_post_id": "122147584575194814",
   "recent_pillars": [
-    "Photos",
     "Offline",
     "Calculators",
     "Weather",
     "Comparison",
-    "Calendar"
+    "Calendar",
+    "Download"
   ],
   "recent_cards": [
-    "ad-6.png",
     "ad-9.png",
     "ad-8.png",
     "ad-4.png",
     "ad-7.png",
-    "ad-9.png"
+    "ad-9.png",
+    "ad-6.png"
   ]
 }
